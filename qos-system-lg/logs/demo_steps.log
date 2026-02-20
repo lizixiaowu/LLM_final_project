@@ -1,0 +1,8 @@
+[all_violations] scenario=QOS_DEMO count=2 limit=10
+[all_violations] flow_ids=["FLOW-001", "FLOW-002"]
+
+=== FLOW FLOW-001 (1/2) ===
+1、[Agent1_AlarmIngest]Alarm Ingestion: QoS alarm detected, flow_id=FLOW-001 alarm_id=ALARM-QOS_DEMO-FLOW-001-20250415
+    Data: {"alarm_id":"ALARM-QOS_DEMO-FLOW-001-20250415","flow_id":"FLOW-001","scenario":"QOS_DEMO","metric":"qos_violation","timestamp":"2025-04-15T00:00:00Z","detail":"Latency violation: actual latency 28.2193 ms exceeds SLA maximum of 20.0 ms"}
+    Email notification: sent to=jiaxingl@126.com subject=[QoS Alarm] FLOW-001 VIOLATED LB-EDGE-01->LB-APP-01
+    Invoking [Agent2_ConfirmAlarm] ...

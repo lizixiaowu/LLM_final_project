@@ -1,0 +1,561 @@
+/Users/macbookpro/miniconda3/lib/python3.13/site-packages/fastmcp/server/server.py:286: DeprecationWarning: Providing `log_level` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+/Users/macbookpro/miniconda3/lib/python3.13/site-packages/fastmcp/server/server.py:286: DeprecationWarning: Providing `debug` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 2.14.3                                │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│                    🖥  Server:      email_mcp                                 │
+│                    🚀 Deploy free: https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                          ✨ FastMCP 3.0 is coming!                           │
+│       Pin `fastmcp < 3` in production, then upgrade when you're ready.       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+[01/20/26 16:26:53] INFO     Starting MCP server 'email_mcp' with server.py:2507
+                             transport 'stdio'                                  
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:53] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] scenario=QOS_DEMO statements=13
+[seed_multipath] (1/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:53] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (2/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:54] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (3/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:55] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (4/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:55] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (5/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:56] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (6/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:57] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (7/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:58] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (8/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:58] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (9/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:26:59] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (10/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:27:00] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (11/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:27:00] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (12/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:27:01] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] (13/13) running...
+Warning: Server host provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_HOST` environment variable will be set, but ignored.
+Warning: Server port provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PORT` environment variable will be set, but ignored.
+Warning: Server path provided, but transport is `stdio`. The `NEO4J_MCP_SERVER_PATH` environment variable will be set, but ignored.
+/app/src/mcp_neo4j_cypher/server.py:49: DeprecationWarning: The 'dependencies' parameter is deprecated as of FastMCP 2.11.4 and will be removed in a future version. Please specify dependencies in a fastmcp.json configuration file instead:
+{
+  "entrypoint": "your_server.py",
+  "environment": {
+    "dependencies": ["neo4j", "pydantic"]
+  }
+}
+See https://gofastmcp.com/docs/deployment/server-configuration for more information.
+  mcp: FastMCP = FastMCP(
+/usr/local/lib/python3.11/site-packages/fastmcp/server/server.py:294: DeprecationWarning: Providing `stateless_http` when creating a server is deprecated. Provide it when calling `run` or as a global setting instead.
+  self._handle_deprecated_settings(
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                FastMCP 2.13.2                                │
+│                                                                              │
+│                                                                              │
+│                    🖥  Server name: mcp-neo4j-cypher                          │
+│                                                                              │
+│                    📦 Transport:   STDIO                                     │
+│                                                                              │
+│                    📚 Docs:        https://gofastmcp.com                     │
+│                    🚀 Hosting:     https://fastmcp.cloud                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[01/20/26 08:27:02] INFO     Starting MCP server                  server.py:1974
+                             'mcp-neo4j-cypher' with transport                  
+                             'stdio'                                            
+[seed_multipath] done
